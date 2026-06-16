@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name]! 👋
+# Hi there, I'm Shabir! 👋
 
 ### 🚀 About Me
 I'm a passionate developer and tech enthusiast. I love building things that live on the internet and learning new technologies. 
