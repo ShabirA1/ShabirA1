@@ -3,11 +3,11 @@
 ### 🚀 About Me
 I'm a passionate developer and tech enthusiast. I love building things that live on the internet and learning new technologies. 
 
-* 🔭 **I’m currently working on:** [Project Name or "Learning New Frameworks"]
-* 🌱 **I’m currently learning:** [Languages/Tech, e.g., React, Python, Go]
-* 👯 **I’m looking to collaborate on:** Open-source projects or interesting web apps
-* 💬 **Ask me about:** [Your interests, e.g., Web development, gaming, anime]
-* ⚡ **Fun fact:** [A fun or quirky fact about yourself]
+* 🔭 **I’m currently working on:** My digital portfolio
+* 🌱 **I’m currently learning:** Python, CSS and HTML
+* 👯 **I’m looking to collaborate on:** 
+* 💬 **Ask me about:** Web development, programming
+* ⚡ **Fun fact:** I enjoy swimming 
 
 ---
 
